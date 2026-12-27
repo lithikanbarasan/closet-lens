@@ -26,7 +26,7 @@ Lens Studio measures the world in centimeters, so a 20 inch wide top is drawn ex
 | [`GarmentPanel.ts`](Assets/Scripts/GarmentPanel.ts) | Builds one top at real size: photo, outline, hanger and price tag |
 | [`ClothingRack.ts`](Assets/Scripts/ClothingRack.ts) | Hangs the tops, turns them to face you and swings them on the rail |
 | [`CompareController.ts`](Assets/Scripts/CompareController.ts) | Decides which of your tops to compare with and lines up the shoulders |
-| [`FitComparison.ts`](Assets/Scripts/FitComparison.ts) | Turns two sets of measurements into "1 in wider" |
+| [`FitComparison.ts`](Assets/Scripts/FitComparison.ts) | Turns two sets of measurements into "1 inch wider" |
 | [`StripMesh.ts`](Assets/Scripts/StripMesh.ts) | Draws lines as thin meshes for the outlines, rail and hangers |
 | [`trace_garments.py`](tools/trace_garments.py) | Cuts each top out of a floor photo and traces its outline |
 
