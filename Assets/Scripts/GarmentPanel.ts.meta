@@ -1,0 +1,89 @@
+- !<AssetImportMetadata/4b7ea2af-89b9-4da8-9d74-13fe446ef40a>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 49b9c17d-9b2b-4082-9362-e6c4d3e747fa
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 49b9c17d-9b2b-4082-9362-e6c4d3e747fa
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 17ddf886-82f3-4622-8fa7-72897e9ad033
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/17ddf886-82f3-4622-8fa7-72897e9ad033>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: eb095194-eb38-4b56-b94c-62d292d1e8b2
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    color: false
+    darkFabric: false
+    displayName: false
+    fit: false
+    grabbable: false
+    lengthIn: false
+    material: false
+    outlineOnly: false
+    photo: false
+    photoMaterial: false
+    pitToPitIn: false
+    priceUsd: false
+    shapeName: false
+    shoulderIn: false
+    sizeLabel: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - displayName: Top
+      fit: fitted
+      pitToPitIn: !<float> 20.000000
+      shoulderIn: !<float> 17.000000
+      lengthIn: !<float> 26.000000
+      sizeLabel: ""
+      priceUsd: !<float> 0.000000
+      shapeName: kith
+      material: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      color: !<Vec4> {x: 1.000000, y: 0.620000, z: 0.740000, w: 1.000000}
+      outlineOnly: false
+      photo: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      photoMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      darkFabric: false
+      grabbable: true
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input string displayName = "Top" {"hint":"What to call it in the Lens"}'
+    - '// @input string fit = "fitted" {"hint":"Listings are compared against your own top with the same fit", "widget":"combobox", "values":[{"label":"Fitted", "value":"fitted"}, {"label":"Baggy", "value":"baggy"}, {"label":"Tank", "value":"tank"}]}'
+    - '// @input float pitToPitIn = 20 {"hint":"Armpit to armpit, laid flat (inches)"}'
+    - '// @input float shoulderIn = 17 {"hint":"Shoulder seam to shoulder seam (inches)"}'
+    - '// @input float lengthIn = 26 {"hint":"Top of shoulder to hem (inches)"}'
+    - "// @input string sizeLabel {\"hint\":\"Size on the seller's label, like XS\"}"
+    - '// @input float priceUsd {"hint":"Asking price in dollars. Listings with a size show both on a tag"}'
+    - '// @input string shapeName = "kith" {"hint":"Name of the traced silhouette in GarmentShapes"}'
+    - '// @input Asset.Material material {"hint":"Material for the outline"}'
+    - '// @input vec4 color = "{1.0, 0.62, 0.74, 1.0}" {"hint":"Outline color", "widget":"color"}'
+    - '// @input bool outlineOnly {"hint":"Draw only the outline, so another garment can be seen through it"}'
+    - '// @input Asset.Texture photo {"hint":"Cutout photo with a see-through background"}'
+    - '// @input Asset.Material photoMaterial {"hint":"Material for the photo"}'
+    - '// @input bool darkFabric {"hint":"Specs can only add light, so black fabric is see-through. This keeps an outline around it"}'
+    - '// @input bool grabbable = true {"hint":"Whether this garment can be pinched and moved"}'

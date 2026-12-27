@@ -1,0 +1,60 @@
+- !<AssetImportMetadata/68f88b33-abd1-4163-a63f-8488d3518e50>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> ed5cfdda-bca2-4a30-b107-3f6ba4fe629e
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> ed5cfdda-bca2-4a30-b107-3f6ba4fe629e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> cedd9e9e-512d-42ba-8624-500500c51869
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/cedd9e9e-512d-42ba-8624-500500c51869>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 32186d32-e506-4513-a704-ce4cdb92a97a
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    listings: false
+    material: false
+    nameLabel: false
+    viewer: false
+    widthCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - listings: !<MappingBased.AssignableType_1[]>
+        []
+      widthCm: !<float> 60.000000
+      material: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      nameLabel: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      viewer: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1[] listings {"hint":"Tops to hang, from left to right"}'
+    - '// @input float widthCm = 60 {"hint":"Distance between the first and last top"}'
+    - '// @input Asset.Material material {"hint":"Material for the rail"}'
+    - '// @input Component.Text nameLabel {"hint":"Text that names the top being pointed at"}'
+    - '// @input SceneObject viewer {"hint":"The camera, so tops can come toward whoever is looking"}'

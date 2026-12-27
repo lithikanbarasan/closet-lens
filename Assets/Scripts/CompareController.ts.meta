@@ -1,0 +1,57 @@
+- !<AssetImportMetadata/896bcf88-fd5a-429e-983d-c57ae19e8fa8>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 4c5b0182-bec1-448d-9cad-098fe763c09c
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 4c5b0182-bec1-448d-9cad-098fe763c09c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> b43c5a0e-0f33-47a3-96e6-63e01f84e8f2
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/b43c5a0e-0f33-47a3-96e6-63e01f84e8f2>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 385b3031-06c2-431e-b1d7-1435a0184d9a
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    label: false
+    myTops: false
+    nameLabel: false
+    rack: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - rack: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      myTops: !<MappingBased.AssignableType_2[]>
+        []
+      label: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      nameLabel: !<reference.Text> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 rack {"hint":"Where the listings hang"}'
+    - '// @input AssignableType_2[] myTops {"hint":"Tops you own that already fit, all in the same spot"}'
+    - '// @input Component.Text label {"hint":"Text that shows the differences"}'
+    - '// @input Component.Text nameLabel {"hint":"Text above your top that says which one it is"}'
