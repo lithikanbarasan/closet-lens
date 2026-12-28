@@ -2,9 +2,7 @@
 
 A Lens for Snap's Specs that shows secondhand tops at their real size, so you can compare them with clothes you already own before you buy.
 
-[![A striped fitted tee dropped on the outline of my favorite fitted tee. It's almost the same size, and the small differences are listed below it](demo/preview.gif)](demo/closet-lens-demo.mp4)
-
-[Watch the 45 second demo](demo/closet-lens-demo.mp4)
+![A striped fitted tee dropped on the outline of my favorite fitted tee. It's almost the same size, and the small differences are listed below it](demo/preview.gif)
 
 ## Why I made it
 
