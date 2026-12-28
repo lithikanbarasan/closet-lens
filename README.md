@@ -4,6 +4,12 @@ A Lens for Snap's Specs that shows secondhand tops at their real size, so you ca
 
 ![A striped fitted tee dropped on the outline of my favorite fitted tee. It's almost the same size, and the small differences are listed below it](demo/preview.gif)
 
+
+**Watch the full 45 second demo:**
+
+https://github.com/user-attachments/assets/4d92e11b-9225-4437-89a3-548762897f03
+
+
 ## Why I made it
 
 A size tag doesn't tell you much when you buy clothes secondhand. An XS from one brand can be a medium from another, and "21.5 inches pit to pit" is hard to picture. What I really want to know is how a top compares to one that already fits me.
